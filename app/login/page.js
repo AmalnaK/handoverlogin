@@ -28,7 +28,7 @@ function LoginPage() {
     <main className={styles['lean-loginPage']}>
       <div className={styles['lean-card']}>
         <div className={styles['lean-logo']}>
-          <img src="/leanlogo.svg" alt="Lean Logo" />
+          <img src="/faydnlogo.png" alt="Fydn Logo" />
         </div>
         <h2 className={styles['lean-title']}>Enter Login Details</h2>
         <p className={styles['lean-subtitle']}>Welcome back!</p>
@@ -68,7 +68,7 @@ function LoginPage() {
             <button
               type="button"
               className={styles['lean-forgotBtn']}
-              onClick={() => alert('Forgot Password Clicked')}
+              onClick={() => router.push('/forgot-password')}
             >
               Forgot Password?
             </button>
