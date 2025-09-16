@@ -1,0 +1,167 @@
+.reset_page {
+  min-height: 100vh;
+  background:
+    linear-gradient(0deg, rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
+    url('/leanloginbd.jpg') lightgray 50% / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.reset_card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+  padding: 32px 24px;
+  border-radius: 20px;
+  background: #FFF;
+  box-sizing: border-box;
+}
+
+.reset_outerWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+
+.reset_wrapper1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.reset_wrapperA {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.reset_heading {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #171717;
+  text-align: center;
+  font-family: Inter, sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 45px;
+}
+
+.reset_subheading {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #171717;
+  text-align: center;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.reset_wrapperB {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.reset_label {
+  color: #21222B;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.reset_input {
+  display: flex;
+  width: 100%;
+  padding: 12px 16px;
+  align-items: center;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 0.6px solid #21222A;
+  color: #21222A;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.reset_small {
+  color: #6B7280;
+  text-align: left;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.reset_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 32px;
+  border-radius: 8px;
+  background: #2463EB;
+  color: #FFF;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  border: none;
+  cursor: pointer;
+}
+
+.reset_backLink {
+  color: #21222B;
+  text-align: center;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 8px;
+}
+
+.reset_loginLink {
+  color: #385DFF;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .reset_card {
+    padding: 24px 16px;
+  }
+  .reset_heading {
+    font-size: 26px;
+    line-height: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .reset_heading {
+    font-size: 22px;
+    line-height: 30px;
+  }
+  .reset_button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}

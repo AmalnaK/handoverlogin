@@ -9,100 +9,96 @@
 }
 
 .lean-card {
+  display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 15px;
-  padding: 30px 56px;
-  background: #FFF;
-  border-radius: 20px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-  max-width: 420px;
+  justify-content: center;
+  padding: 32px 16px;
   width: 100%;
-  max-height: 720px;
-  overflow-y: auto;
+  max-width: 550px;
+  min-height: 558px;
+  background: #fff;
+  border-radius: 20px;
   box-sizing: border-box;
-  flex-grow: 0;
-  height: auto;
+}
+
+.lean-cardWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  max-width: 497px;
+  flex-shrink: 1;
+  flex: 1 1 auto;
 }
 
 .lean-logo {
-  margin-bottom: 32px;
+  margin: 32px 0 4px 0;
 }
 
 .lean-logo img {
-  width: 120px;
-  height: auto;
-  display: block;
-  margin: 0 auto;
+  width: 113px;
+  height: 45px;
+  flex-shrink: 0;
+  aspect-ratio: 113 / 45;
+  max-width: 100%;
 }
 
-.lean-title {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 1;
-  line-clamp: 1;
-  align-self: stretch;
-  overflow: hidden;
-  color: #171717;
-  text-align: center;
-  text-overflow: ellipsis;
-  font-family: Helvetica, sans-serif;
-  font-size: 30px;
-  font-style: normal;
-  font-weight: 700;
-  line-height: 120%;
-  letter-spacing: -0.3px;
-  margin-bottom: 8px;
-  background: none;
+.lean-headingWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
 }
 
 .lean-subtitle {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 1;
-  line-clamp: 1;
-  align-self: stretch;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 280px;
+  height: 20px;
   overflow: hidden;
-  color: #525252;
-  text-align: center;
   text-overflow: ellipsis;
-  font-family: Helvetica, sans-serif;
-  font-size: 16px;
-  font-style: normal;
+  white-space: nowrap;
+  color: var(--Grayscale-900, #171717);
+  text-align: center;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
   font-weight: 400;
-  line-height: 160%;
-  letter-spacing: -0.16px;
-  margin-bottom: 20px;
-}
-
-.lean-label {
-  display: block;
-  text-align: left;
-  color: #21222B;
-  font-family: Roboto, sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  margin-bottom: 6px;
 }
 
 .lean-form {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  align-items: flex-start;
+  gap: 8px;
   width: 100%;
 }
 
-.lean-input {
-  padding: 10px 16px;
-  width: 100%;
-  max-width: 100%;
-  font-family: Roboto, sans-serif;
-  font-size: 15px;
-  font-weight: 400;
+.lean-label {
+  text-align: left;
   color: #21222B;
-  opacity: 0.5;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  margin-bottom: 4px;
+}
+
+.lean-input {
+  width: 100%;
+  padding: 12px 16px;
   border-radius: 8px;
   border: 0.6px solid #21222A;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #21222B;
+  background: #FFF;
   box-sizing: border-box;
 }
 
@@ -113,16 +109,15 @@
 
 .lean-input:focus {
   outline: none;
-  border-color: #1552ef;
+  border-color: #1552EF;
   box-shadow: 0 0 0 3px rgba(21, 82, 239, 0.1);
-  opacity: 1;
 }
 
 .lean-rememberForgotWrapper {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 20px;
+  margin: 8px 0 20px 0;
   width: 100%;
 }
 
@@ -131,7 +126,7 @@
   align-items: center;
   gap: 8px;
   color: rgba(33, 34, 43, 0.8);
-  font-family: Roboto, sans-serif;
+  font-family: Inter, sans-serif;
   font-size: 14px;
   font-weight: 400;
   cursor: pointer;
@@ -140,9 +135,8 @@
 .lean-checkbox {
   width: 18px;
   height: 18px;
-  flex-shrink: 0;
   border-radius: 3.6px;
-  border: 0.54px solid #21222A;
+  border: 0.6px solid #21222A;
   background: #FFF;
   cursor: pointer;
 }
@@ -150,33 +144,30 @@
 .lean-forgotBtn {
   background: none;
   border: none;
-  color: #0B1CD5;
-  font-family: Roboto, sans-serif;
+  color: #1552EF;
+  font-family: Inter, sans-serif;
   font-size: 14px;
   font-weight: 400;
   text-decoration: underline;
   cursor: pointer;
   padding: 0;
-  text-align: right;
 }
 
 .lean-continueBtn,
 .lean-ssoBtn {
   width: 100%;
-  max-width: 100%;
   height: 42px;
   border-radius: 8px;
-  font-family: Roboto, sans-serif;
+  font-family: Inter, sans-serif;
   font-size: 16px;
   font-weight: 500;
   cursor: pointer;
-  margin: 0 auto 16px auto;
-  display: block;
+  margin-bottom: 16px;
   transition: background-color 0.3s ease;
 }
 
 .lean-continueBtn {
-  background: #385DFF;
+  background: #1552EF;
   color: #FFF;
   border: none;
 }
@@ -188,30 +179,29 @@
 .lean-divider {
   display: flex;
   align-items: center;
-  text-align: center;
-  margin: 1rem 0;
-  color: #6b7280;
+  gap: 19px;
+  margin: 8px 0;
+  width: 70%;
 }
 
 .lean-divider::before,
 .lean-divider::after {
   content: '';
-  flex: 1;
-  border-bottom: 1px solid #e5e7eb;
+  display: block;
+  flex: 1 1 0;
+  height: 0.6px;
+  background: rgba(33, 34, 42, 0.5);
 }
 
-.lean-divider:not(:empty)::before {
-  margin-right: 0.75em;
-}
-
-.lean-divider:not(:empty)::after {
-  margin-left: 0.75em;
+.lean-divider span {
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #21222B;
 }
 
 .lean-ssoBtn {
-  justify-content: center;
-  align-items: center;
-  padding: 12px 0 11px 0;
   border: 0.6px solid #21222A;
   background: #FFF;
   color: #21222A;
@@ -221,33 +211,31 @@
   background: #f0f0f0;
 }
 
-.lean-helpLink,
-.lean-termsLink {
-  display: block;
-  margin-top: 1rem;
-  font-size: 16px;
-  font-family: Roboto, sans-serif;
-  font-weight: 400;
-  line-height: normal;
+.lean-footerLinks {
+  margin-top: auto;
   text-align: center;
+  font-family: Inter, sans-serif;
+  font-size: 14px;
   width: 100%;
 }
 
 .lean-helpLink {
-  color: #000000;
+  display: block;
   margin-bottom: 8px;
+  color: #000;
+  text-decoration: none;
 }
 
 .lean-termsLink {
-  color: #385DFF;
+  color: #1552EF;
   text-decoration: underline;
   cursor: pointer;
 }
 
 @media (max-width: 600px) {
   .lean-card {
-    padding: 32px 24px;
-    max-width: 90%;
+    width: 90%;
+    padding: 24px;
   }
 
   .lean-continueBtn,
